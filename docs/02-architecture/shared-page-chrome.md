@@ -5,7 +5,7 @@ Every HTML page repeats the same shell.
 ## Order
 
 1. Google Tag Manager snippet at the start of `<head>`
-2. Metadata, fonts, CSS, JSON-LD
+2. Metadata, favicon files, fonts, CSS, JSON-LD
 3. Google Tag Manager `<noscript>` immediately after `<body>`
 4. Skip link
 5. Header with logo, desktop nav, mobile `<details class="menu">`, and **Book a free call**

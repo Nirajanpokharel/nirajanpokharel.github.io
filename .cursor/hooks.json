@@ -3,20 +3,15 @@
   "hooks": {
     "afterFileEdit": [
       {
-        "command": "python scripts/sync-docs.py --from-hook",
-        "timeout": 30
+        "command": ".cursor/hooks/sync-docs.ps1",
+        "matcher": "Write|TabWrite",
+        "timeout": 60
       }
     ],
     "afterTabFileEdit": [
       {
-        "command": "python scripts/sync-docs.py --from-hook",
-        "timeout": 30
-      }
-    ],
-    "stop": [
-      {
-        "command": "python scripts/sync-docs.py --from-hook",
-        "timeout": 30
+        "command": ".cursor/hooks/sync-docs.ps1",
+        "timeout": 60
       }
     ]
   }

@@ -22,7 +22,7 @@ Brand values live on `:root` in `site.css`. The reference list is in [design tok
 
 Common classes: `.band`, `.wrap`, `.h2`, `.lead`, `.btn` with `.p` `.d` `.s` `.inv`, `.grain`, `.card`, `.faq` / `details.q`, `.pk`, `.cta`, `footer.site`, `.wa`, `.rv`.
 
-Inner heroes use `.phero`. Picture heroes add `.pic`.
+Inner heroes use `.phero`. Picture heroes add `.pic`. The About hero also uses `.aboutpic` so the portrait stays framed on the right.
 
 ## Motion
 

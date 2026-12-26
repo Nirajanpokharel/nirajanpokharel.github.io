@@ -7,9 +7,13 @@
 | `{name}-640.webp` | Mobile and list thumbnails |
 | `{name}-1100.webp` | Desktop and service heroes |
 | `hero-night-1500.webp` / `hero-night-2400.webp` | Home hero and inner hero background |
-| `hero-dawn-1500.webp` / `hero-dawn-2400.webp` | Home about and closing sections |
+| `hero-dawn-1500.webp` / `hero-dawn-2400.webp` | Home closing section; dawn hero frames |
+| `portrait.webp` / `portrait-640.webp` | About page hero and home `#about` |
 | `hero-depth.webp` | Home shader depth map |
 | `og.jpg` | 1200×630 share image at the site root |
+| `favicon.ico` | Site icon, 16 / 32 / 48, cropped from the portrait |
+| `favicon-32x32.png` | PNG favicon fallback |
+| `apple-touch-icon.png` | 180×180 home-screen icon |
 
 Service photograph stems: `theodolite`, `lens`, `armillary`, `lantern`, `scale`, `dividers`, `clockwork`.
 

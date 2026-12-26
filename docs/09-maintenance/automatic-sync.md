@@ -28,9 +28,9 @@ On Windows you can also run `scripts\sync-docs.cmd`.
 
 - Project rule: `.cursor/rules/documentation-sync.mdc`
 - Skill: `.cursor/skills/sync-project-docs/SKILL.md`
-- Hook: `.cursor/hooks.json` runs the sync after file edits
+- Hook: `.cursor/hooks.json` → `.cursor/hooks/sync-docs.ps1` → `python scripts/sync-docs.py --from-hook` on `afterFileEdit` (matcher `Write|TabWrite`) and `afterTabFileEdit`
 
-The hook skips edits that only touch generated documentation, which prevents a loop.
+The script skips when the edited path is under `docs/_generated/`, catalogue folders, or `scripts/sync-docs.py`, which prevents a loop.
 
 ## Manual changes outside Cursor
 

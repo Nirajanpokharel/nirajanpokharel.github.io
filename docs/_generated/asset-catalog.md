@@ -10,15 +10,16 @@ do_not_edit: true
 | File | Kind | Bytes |
 | --- | --- | ---: |
 | `assets/builder.js` | javascript | 7441 |
-| `assets/home.css` | css | 15490 |
+| `assets/home.css` | css | 15507 |
 | `assets/home.js` | javascript | 12537 |
-| `assets/site.css` | css | 17293 |
+| `assets/site.css` | css | 17779 |
 | `assets/site.js` | javascript | 1453 |
 
 ## Images
 
 | File | Bytes |
 | --- | ---: |
+| `apple-touch-icon.png` | 44611 |
 | `assets/img/armillary-1100.webp` | 102846 |
 | `assets/img/armillary-640.webp` | 34468 |
 | `assets/img/clockwork-1100.webp` | 154164 |
@@ -34,10 +35,14 @@ do_not_edit: true
 | `assets/img/lantern-640.webp` | 40028 |
 | `assets/img/lens-1100.webp` | 102226 |
 | `assets/img/lens-640.webp` | 35230 |
+| `assets/img/portrait-640.webp` | 13198 |
+| `assets/img/portrait.webp` | 23312 |
 | `assets/img/scale-1100.webp` | 76696 |
 | `assets/img/scale-640.webp` | 26076 |
 | `assets/img/theodolite-1100.webp` | 118126 |
 | `assets/img/theodolite-640.webp` | 40382 |
+| `favicon-32x32.png` | 2146 |
+| `favicon.ico` | 7290 |
 | `og.jpg` | 135124 |
 
 ## Fonts

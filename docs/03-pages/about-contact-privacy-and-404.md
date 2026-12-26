@@ -6,7 +6,7 @@
 
 Biography, tools, and work history. Extra `.jobs` and `.tools` rules sit in a page `<style>` block and currently differ from `assets/site.css`.
 
-The home about section still uses `hero-dawn-1500.webp`. The root README describes a future `assets/img/portrait.webp`.
+The hero uses `.phero.pic.aboutpic`: breadcrumbs, heading and lead on the left, and the portrait on the right (`portrait.webp` / `portrait-640.webp`). The home `#about` section uses the same portrait.
 
 ## Contact
 

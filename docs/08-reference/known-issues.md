@@ -9,7 +9,6 @@ These are current facts, not a backlog commitment.
 | `llms.txt` gaps | Home, case-study index, and privacy policy are omitted. |
 | Service count | Home and services hub say seven services; eight service URLs exist. |
 | Guide hub | `/guides/` has no index page. |
-| Portrait | README mentions `portrait.webp`; the file is not in the repository. |
 | Twitter tags | Only `twitter:card` is set. |
 | 404 metadata | No canonical; empty JSON-LD; `og:url` is `/404.html`. |
 

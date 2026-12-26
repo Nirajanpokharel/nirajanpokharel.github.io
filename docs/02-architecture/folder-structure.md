@@ -11,6 +11,9 @@
   sitemap.xml
   llms.txt
   og.jpg
+  favicon.ico
+  favicon-32x32.png
+  apple-touch-icon.png
   .nojekyll
   about/index.html
   contact/index.html

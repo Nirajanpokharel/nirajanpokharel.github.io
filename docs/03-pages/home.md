@@ -22,7 +22,7 @@ Styles: `assets/site.css`, `assets/home.css`
 | `#ai-and-me` | Model-assisted vs human-reviewed work |
 | `#packages` | Starter, Growth, Scale |
 | `#time-zones` | 09:00–17:00 Nepal converted into a chosen city |
-| `#about` | Short biography |
+| `#about` | Short biography beside the portrait |
 | `#questions` | FAQ, also in JSON-LD |
 | `#contact` | Closing call to action |
 
@@ -30,6 +30,7 @@ Styles: `assets/site.css`, `assets/home.css`
 
 - `hero-night-1500.webp` / `hero-night-2400.webp`
 - `hero-dawn-1500.webp` / `hero-dawn-2400.webp`
+- `portrait.webp` / `portrait-640.webp` (home `#about`)
 - `hero-depth.webp` (shader only)
 
 ## Copy that also lives elsewhere

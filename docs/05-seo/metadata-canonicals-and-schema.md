@@ -8,6 +8,7 @@
 - Canonical URL on `https://nirajanp.com.np/`
 - Open Graph title, description, URL, and `og.jpg`
 - `twitter:card` = `summary_large_image`
+- Favicon links to `favicon.ico`, `favicon-32x32.png`, and `apple-touch-icon.png`
 - JSON-LD `@graph` with `WebSite`, `Person`, and usually `ProfessionalService`
 
 ## Page types

@@ -38,15 +38,17 @@ If you use a different address, replace `https://nirajanp.com.np/` in all `.html
 | Colours, type and components | `assets/site.css` (the brand colours are at the top) |
 | Home page sections and motion | `assets/home.css`, `assets/home.js` |
 | Pictures | `assets/img/` |
+| Portrait | `assets/img/portrait.webp` and `assets/img/portrait-640.webp` |
+| Favicon | `favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png` |
 | Picture shown when a link is shared | `og.jpg` (1200 x 630) |
 | Google Tag Manager | Container `GTM-ND86D336` in the `<head>` and after `<body>` on every HTML page |
 
 Prices appear in the home page, the packages page and the script and structured data on the packages page. Change them in all of these places.
 
-## Add your own portrait
+## Portrait and favicon
 
-The About section uses a landscape for now. Save a portrait as `assets/img/portrait.webp` (about 1100 x 1375), then change the picture address inside `<section id="about">` in `index.html`.
+The About page hero and the home `#about` section use Nirajan’s portrait (`assets/img/portrait.webp`, with a 640-wide variant). The browser icon is cropped from the same photograph: `favicon.ico` (16, 32 and 48), plus `favicon-32x32.png` and `apple-touch-icon.png`. Every HTML page links those files with a relative path that matches the page depth.
 
 ## Credits
 
-Fonts: Cormorant Garamond and Manrope, both under the SIL Open Font License (`assets/fonts/`). The mountain and instrument pictures were made with AI and graded to the brand palette.
+Fonts: Cormorant Garamond and Manrope, both under the SIL Open Font License (`assets/fonts/`). The mountain and instrument pictures were made with AI and graded to the brand palette. The portrait is a photograph of Nirajan Pokharel.

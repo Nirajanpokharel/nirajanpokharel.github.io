@@ -21,7 +21,7 @@ These values also appear in Person and ProfessionalService JSON-LD, the footer, 
 
 Privacy policy: `/privacy-policy/`. It covers contact messages, the plan builder, and Google Tag Manager.
 
-Footer year is 2026. Picture credit: mountain and instrument images were made with AI.
+Footer year is 2026. Picture credit: mountain and instrument images were made with AI. The About and home portraits are a photograph of Nirajan Pokharel.
 
 ## Voice
 

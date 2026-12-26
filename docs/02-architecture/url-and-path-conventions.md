@@ -21,7 +21,7 @@ There is no `/guides/` index page. The only guide lives at `/guides/seo-vs-aeo-v
 | 1 | `about/index.html` | `../` |
 | 2 | `services/seo/index.html` | `../../` |
 
-Stylesheets, scripts, fonts, and images must use the correct prefix for the page depth.
+Stylesheets, scripts, fonts, images, and favicon files must use the correct prefix for the page depth. Root pages use `./favicon.ico`; one-level pages use `../favicon.ico`; nested pages use `../../favicon.ico`.
 
 ## Home page exception
 
