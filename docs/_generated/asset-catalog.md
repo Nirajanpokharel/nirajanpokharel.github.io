@@ -1,0 +1,49 @@
+---
+generated: true
+do_not_edit: true
+---
+
+# Asset catalogue
+
+## Stylesheets and scripts
+
+| File | Kind | Bytes |
+| --- | --- | ---: |
+| `assets/builder.js` | javascript | 7441 |
+| `assets/home.css` | css | 15490 |
+| `assets/home.js` | javascript | 12537 |
+| `assets/site.css` | css | 17293 |
+| `assets/site.js` | javascript | 1453 |
+
+## Images
+
+| File | Bytes |
+| --- | ---: |
+| `assets/img/armillary-1100.webp` | 102846 |
+| `assets/img/armillary-640.webp` | 34468 |
+| `assets/img/clockwork-1100.webp` | 154164 |
+| `assets/img/clockwork-640.webp` | 52174 |
+| `assets/img/dividers-1100.webp` | 107140 |
+| `assets/img/dividers-640.webp` | 32780 |
+| `assets/img/hero-dawn-1500.webp` | 144374 |
+| `assets/img/hero-dawn-2400.webp` | 324962 |
+| `assets/img/hero-depth.webp` | 9872 |
+| `assets/img/hero-night-1500.webp` | 96578 |
+| `assets/img/hero-night-2400.webp` | 221036 |
+| `assets/img/lantern-1100.webp` | 123374 |
+| `assets/img/lantern-640.webp` | 40028 |
+| `assets/img/lens-1100.webp` | 102226 |
+| `assets/img/lens-640.webp` | 35230 |
+| `assets/img/scale-1100.webp` | 76696 |
+| `assets/img/scale-640.webp` | 26076 |
+| `assets/img/theodolite-1100.webp` | 118126 |
+| `assets/img/theodolite-640.webp` | 40382 |
+| `og.jpg` | 135124 |
+
+## Fonts
+
+| File | Bytes |
+| --- | ---: |
+| `assets/fonts/cormorant-garamond-italic.woff2` | 39260 |
+| `assets/fonts/cormorant-garamond.woff2` | 37640 |
+| `assets/fonts/manrope.woff2` | 24532 |

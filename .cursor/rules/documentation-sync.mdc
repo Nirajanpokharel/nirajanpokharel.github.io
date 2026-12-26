@@ -1,0 +1,15 @@
+---
+description: Keep project documentation in sync after any site or docs change
+alwaysApply: true
+---
+
+# Documentation sync
+
+This repository keeps standard docs in `docs/`. After any change to HTML, CSS, JS, assets, SEO files, or documentation:
+
+1. Update the matching hand-written note under `docs/` when behaviour, copy sources, or process changed.
+2. Run `python scripts/sync-docs.py`.
+3. Do not hand-edit files whose front matter contains `generated: true`.
+4. If a new page, asset folder, or top-level section was added, confirm the sync created the catalogue or section file. If a required folder or file is missing, the sync recreates it.
+
+Naming: numbered kebab-case folders, kebab-case markdown files. Details: `docs/09-maintenance/documentation-conventions.md`.

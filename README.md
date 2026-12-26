@@ -2,6 +2,10 @@
 
 A static website in plain HTML, CSS and JavaScript. There is nothing to install or build. All internal links are relative, so it works on a custom domain and on a GitHub project address such as `username.github.io/nirajan-website/`.
 
+Full project documentation, including architecture, pages, SEO, and the automatic sync, is in [`docs/README.md`](docs/README.md).
+
+**Project documentation** lives in [`docs/README.md`](docs/README.md) (architecture, pages, SEO, operations). After site changes, run `python scripts/sync-docs.py` to refresh generated inventories under `docs/_generated/`.
+
 ## Put it live on GitHub Pages
 
 1. Sign in to GitHub and create a **public** repository, for example `nirajan-website`.
@@ -35,6 +39,7 @@ If you use a different address, replace `https://nirajan.p.com.np/` in all `.htm
 | Home page sections and motion | `assets/home.css`, `assets/home.js` |
 | Pictures | `assets/img/` |
 | Picture shown when a link is shared | `og.jpg` (1200 x 630) |
+| Google Tag Manager | Container `GTM-ND86D336` in the `<head>` and after `<body>` on every HTML page |
 
 Prices appear in the home page, the packages page and the script and structured data on the packages page. Change them in all of these places.
 

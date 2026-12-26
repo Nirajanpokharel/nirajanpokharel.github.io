@@ -1,0 +1,23 @@
+# Packages, prices, and copy sources
+
+Starting prices are repeated. Change every copy in the same edit.
+
+| Place | What to update |
+| --- | --- |
+| Home package cards | `$150`, `$350`, `$500` |
+| Home FAQ answer and FAQ JSON-LD | Same figures |
+| Packages cards and builder labels | Same figures |
+| `window.SITE.pk` on `packages/index.html` | `price` values used by `builder.js` |
+| Packages `OfferCatalog` JSON-LD | `price` 150 / 350 / 500 |
+| Every page `ProfessionalService.priceRange` | `$150-$500 per month` |
+
+Step-by-step: [changing prices](../07-operations/changing-prices.md).
+
+## Other repeated copy
+
+- WhatsApp prefill text
+- Footer service list
+- Header call to action
+- Case-study figures on the home page and service pages
+
+There is no shared data file for HTML copy. Search the repository before you change a repeated fact.

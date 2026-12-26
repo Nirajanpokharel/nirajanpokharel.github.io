@@ -1,0 +1,32 @@
+# Metadata, canonicals, and schema
+
+## Every indexable page
+
+- `lang="en-GB"`
+- Unique `<title>` and meta description
+- `robots` allowing index and follow, with large image previews
+- Canonical URL on `https://nirajan.p.com.np/`
+- Open Graph title, description, URL, and `og.jpg`
+- `twitter:card` = `summary_large_image`
+- JSON-LD `@graph` with `WebSite`, `Person`, and usually `ProfessionalService`
+
+## Page types
+
+| Page | Extra schema |
+| --- | --- |
+| Home | `WebPage`, `FAQPage` |
+| About | `ProfilePage`, breadcrumbs |
+| Contact | `ContactPage`, breadcrumbs |
+| Packages | `OfferCatalog`, `FAQPage`, breadcrumbs |
+| Service detail | `Service`, `FAQPage`, breadcrumbs |
+| Guide and FigsFlow study | `Article`, breadcrumbs |
+| 404 | Empty graph, `noindex`, no canonical |
+
+## Rules
+
+- Canonical, `og:url`, and sitemap `<loc>` must match.
+- FAQ visible on the page must match `FAQPage` JSON-LD.
+- Package prices in `OfferCatalog` must match the visible cards and `window.SITE`.
+- After metadata edits, run the documentation sync and read [`url-map.md`](../_generated/url-map.md).
+
+Twitter tags currently stop at the card type. Add title, description, and image tags if you want fuller cards.
