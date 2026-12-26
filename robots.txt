@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nirajan.p.com.np/sitemap.xml
+Sitemap: https://nirajanp.com.np/sitemap.xml

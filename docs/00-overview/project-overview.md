@@ -22,9 +22,7 @@ B2B and SaaS brands that need organic search, AI-search visibility, paid acquisi
 
 ## Canonical address
 
-Page canonicals, Open Graph URLs, the sitemap, `robots.txt`, and `llms.txt` currently use `https://nirajan.p.com.np/`.
-
-The `CNAME` file currently contains `nirajanp.com.np`. Those two host names must match before the custom domain is treated as settled. See [custom domain](../01-getting-started/custom-domain.md) and [known issues](../08-reference/known-issues.md).
+Page canonicals, Open Graph URLs, the sitemap, `robots.txt`, `llms.txt`, and the `CNAME` file use `https://nirajanp.com.np/` / `nirajanp.com.np`. See [custom domain](../01-getting-started/custom-domain.md).
 
 ## Measurement
 

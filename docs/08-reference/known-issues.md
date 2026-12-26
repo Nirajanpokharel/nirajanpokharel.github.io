@@ -4,7 +4,6 @@ These are current facts, not a backlog commitment.
 
 | Issue | Detail |
 | --- | --- |
-| Domain mismatch | `CNAME` is `nirajanp.com.np`; canonicals use `nirajan.p.com.np`. |
 | README branch | Root README says publish from `main`; the local branch is `master`. |
 | Missing `og.png` | FigsFlow Article JSON-LD references `og.png`. The share image on disk is `og.jpg`. |
 | `llms.txt` gaps | Home, case-study index, and privacy policy are omitted. |

@@ -16,9 +16,9 @@ Full project documentation, including architecture, pages, SEO, and the automati
 
 ## Use your own domain
 
-Every canonical link, the sitemap and the structured data point to `https://nirajan.p.com.np/`. In **Settings > Pages**, enter that name under **Custom domain**, then add the DNS record GitHub asks for at your domain provider. Turn on **Enforce HTTPS** once it is offered.
+Every canonical link, the sitemap and the structured data point to `https://nirajanp.com.np/`. In **Settings > Pages**, enter that name under **Custom domain**, then add the DNS record GitHub asks for at your domain provider. Turn on **Enforce HTTPS** once it is offered.
 
-If you use a different address, replace `https://nirajan.p.com.np/` in all `.html` files, `sitemap.xml`, `robots.txt` and `llms.txt` before you publish. Otherwise Google is told the real page is somewhere else.
+If you use a different address, replace `https://nirajanp.com.np/` in all `.html` files, `sitemap.xml`, `robots.txt` and `llms.txt` before you publish. Otherwise Google is told the real page is somewhere else.
 
 ## After it is live
 

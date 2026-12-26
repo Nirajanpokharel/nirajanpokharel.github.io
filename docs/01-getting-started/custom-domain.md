@@ -4,11 +4,11 @@
 
 | Place | Host |
 | --- | --- |
-| HTML canonicals, Open Graph, JSON-LD | `https://nirajan.p.com.np/` |
-| `sitemap.xml`, `robots.txt`, `llms.txt` | `https://nirajan.p.com.np/` |
+| HTML canonicals, Open Graph, JSON-LD | `https://nirajanp.com.np/` |
+| `sitemap.xml`, `robots.txt`, `llms.txt` | `https://nirajanp.com.np/` |
 | `CNAME` | `nirajanp.com.np` |
 
-These must be the same host. Pick one public domain, then update every canonical, sitemap entry, robots sitemap line, `llms.txt` link, Open Graph URL, JSON-LD URL, and the `CNAME` file.
+The public host is `nirajanp.com.np`. Canonicals, sitemap entries, the robots sitemap line, `llms.txt` links, Open Graph URLs, JSON-LD URLs, and the `CNAME` file all use that host. If the public domain changes, update every one of those places together.
 
 ## GitHub Pages steps
 

@@ -5,7 +5,7 @@
 - `lang="en-GB"`
 - Unique `<title>` and meta description
 - `robots` allowing index and follow, with large image previews
-- Canonical URL on `https://nirajan.p.com.np/`
+- Canonical URL on `https://nirajanp.com.np/`
 - Open Graph title, description, URL, and `og.jpg`
 - `twitter:card` = `summary_large_image`
 - JSON-LD `@graph` with `WebSite`, `Person`, and usually `ProfessionalService`

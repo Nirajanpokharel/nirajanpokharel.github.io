@@ -4,23 +4,23 @@
 
 ## Services
 
-- [All services](https://nirajan.p.com.np/services/)
-- [SEO](https://nirajan.p.com.np/services/seo/)
-- [AI search optimisation (AEO and GEO)](https://nirajan.p.com.np/services/ai-search-optimisation/)
-- [B2B SaaS SEO](https://nirajan.p.com.np/services/b2b-saas-seo/)
-- [International SEO](https://nirajan.p.com.np/services/international-seo/)
-- [PPC and paid social](https://nirajan.p.com.np/services/ppc-paid-social/)
-- [Analytics and tracking](https://nirajan.p.com.np/services/analytics-tracking/)
-- [Website design and CMS](https://nirajan.p.com.np/services/website-design/)
-- [Marketing automation](https://nirajan.p.com.np/services/marketing-automation/)
+- [All services](https://nirajanp.com.np/services/)
+- [SEO](https://nirajanp.com.np/services/seo/)
+- [AI search optimisation (AEO and GEO)](https://nirajanp.com.np/services/ai-search-optimisation/)
+- [B2B SaaS SEO](https://nirajanp.com.np/services/b2b-saas-seo/)
+- [International SEO](https://nirajanp.com.np/services/international-seo/)
+- [PPC and paid social](https://nirajanp.com.np/services/ppc-paid-social/)
+- [Analytics and tracking](https://nirajanp.com.np/services/analytics-tracking/)
+- [Website design and CMS](https://nirajanp.com.np/services/website-design/)
+- [Marketing automation](https://nirajanp.com.np/services/marketing-automation/)
 
 ## Work and guides
 
-- [FigsFlow SaaS SEO case study](https://nirajan.p.com.np/case-studies/figsflow-saas-seo/)
-- [SEO vs AEO vs GEO](https://nirajan.p.com.np/guides/seo-vs-aeo-vs-geo/)
+- [FigsFlow SaaS SEO case study](https://nirajanp.com.np/case-studies/figsflow-saas-seo/)
+- [SEO vs AEO vs GEO](https://nirajanp.com.np/guides/seo-vs-aeo-vs-geo/)
 
 ## About
 
-- [Packages and prices](https://nirajan.p.com.np/packages/)
-- [About](https://nirajan.p.com.np/about/)
-- [Contact](https://nirajan.p.com.np/contact/)
+- [Packages and prices](https://nirajanp.com.np/packages/)
+- [About](https://nirajanp.com.np/about/)
+- [Contact](https://nirajanp.com.np/contact/)
