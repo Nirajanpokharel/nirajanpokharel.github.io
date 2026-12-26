@@ -13,7 +13,7 @@ Start here, then open the numbered folders in order if you are new to the projec
 | [`02-architecture/`](02-architecture/) | How pages, paths, and shared chrome fit together |
 | [`03-pages/`](03-pages/) | Page-by-page notes and a live catalogue |
 | [`04-assets/`](04-assets/) | CSS, JavaScript, images, and fonts |
-| [`05-seo/`](05-seo/) | Metadata, schema, sitemap, robots, and `llms.txt` |
+| [`05-seo/`](05-seo/) | Metadata, schema, sitemap, robots, `llms.txt`, and URL audits |
 | [`06-content/`](06-content/) | Brand, contact details, packages, and copy sources |
 | [`07-operations/`](07-operations/) | How to add pages, change prices, and publish |
 | [`08-reference/`](08-reference/) | Design tokens and known issues |

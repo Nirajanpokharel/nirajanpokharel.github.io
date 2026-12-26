@@ -24,12 +24,31 @@
   case-studies/index.html
   case-studies/<study-slug>/index.html
   guides/<guide-slug>/index.html
+  tools/index.html
+  tools/seoaudit/index.html
+  tools/link-extractor/index.html
+  tools/serp-preview/index.html
+  tools/meta-length/index.html
+  tools/utm-builder/index.html
+  tools/faq-schema/index.html
+  tools/llms-txt/index.html
+  tools/landing-checklist/index.html
+  tools/keyword-intent/index.html
   assets/
     site.css
     site.js
     home.css
     home.js
     builder.js
+    seoaudit.js
+    link-extractor.js
+    serp-preview.js
+    meta-length.js
+    utm-builder.js
+    faq-schema.js
+    llms-txt.js
+    landing-checklist.js
+    keyword-intent.js
     fonts/
     img/
 ```

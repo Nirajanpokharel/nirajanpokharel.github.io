@@ -17,6 +17,21 @@ Hub: `services/index.html` → `/services/`
 
 Most detail pages use `.phero.pic` with `*-1100.webp` and a `srcset` that also lists `*-640.webp`.
 
+## Four pillars on existing URLs
+
+`/services/` groups the eight service pages into four pillars. No new public routes were added.
+
+| Pillar | Existing URLs |
+| --- | --- |
+| Search Visibility | `/services/seo/`, `/services/ai-search-optimisation/`, `/services/b2b-saas-seo/`, `/services/international-seo/` |
+| Creative Advertising | `/services/ppc-paid-social/` |
+| Conversion Experiences | `/services/website-design/` |
+| Growth Intelligence | `/services/analytics-tracking/`, `/services/marketing-automation/` |
+
+Creative advertising copy lives on the PPC page: scripts, concepts, hooks, UGC-style scripts, and campaign messaging. Landing-page strategy, conversion copy, structure, and UX recommendations live on the website-design page. Build claims stay within the existing FigsFlow, WordPress, custom CMS, and static HTML work. Filming and specialist production are described as partner or in-house team work.
+
+Honest limits: campaign management and website build are documented executed work. Scriptwriting and conversion-copy strategy are offered services. The FigsFlow CMS build was collaboration with developers and the SEO Lead. This site does not publish advertising results.
+
 ## Shared outline
 
 1. Hero, breadcrumbs, WhatsApp and plan-builder links
@@ -28,9 +43,9 @@ Most detail pages use `.phero.pic` with `*-1100.webp` and a `srcset` that also l
 7. Related cards
 8. Closing call to action
 
-## Count mismatch
+## Service count
 
-The home page and services hub say “seven services”. The footer and sitemap also include B2B SaaS SEO, which makes eight service URLs. Keep those lists in agreement when you add or rename a service.
+The home page and services hub now present four pillars and all eight service URLs, including B2B SaaS SEO. Footer destinations stay the same, with `/tools/` added to the More list. The services hub also links to the free tools, including the PageSpeed check, the link extractor, and the snippet, schema, and conversion helpers.
 
 ## New service checklist
 

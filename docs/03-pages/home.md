@@ -10,11 +10,11 @@ Styles: `assets/site.css`, `assets/home.css`
 | ID | Role |
 | --- | --- |
 | Hero | Night-to-dawn WebGL sunrise over the Himalayan photograph |
-| `#what-i-do` | Positioning sentence and brand list |
-| `#results` | FigsFlow +76% organic sessions |
+| `#what-i-do` | Business-outcome positioning sentence and brand list |
+| `#results` | FigsFlow +76% organic sessions (527 to 927) |
 | `#how-search-works` | Tabs for Google results, direct answer, and AI assistant |
 | `#seo-aeo-geo` | Comparison table |
-| `#services` | Seven service rows with instrument photographs |
+| `#services` | Four pillars, then eight service rows grouped under those pillars, with instrument photographs |
 | `#problems` | Horizontal problem strip |
 | `#ai-visibility` | 870k AI search impressions |
 | `#process` | Four-stage ridge graphic |
@@ -32,6 +32,20 @@ Styles: `assets/site.css`, `assets/home.css`
 - `hero-dawn-1500.webp` / `hero-dawn-2400.webp`
 - `portrait.webp` / `portrait-640.webp` (home `#about`)
 - `hero-depth.webp` (shader only)
+
+## Positioning and calls to action
+
+The hero headline is “Rank where buyers search. Get chosen when they decide.” Supporting copy treats SEO as a customer-acquisition channel for B2B and SaaS brands. The mountain remains the visual journey; services and outcomes stay explicit.
+
+The services section presents four pillars on the existing URLs: Search Visibility, Creative Advertising, Conversion Experiences, and Growth Intelligence. Visible lines include “Ads that stop the scroll, tell a story and stay remembered.”, “Landing pages that turn attention into action.” and “One memorable story, from first impression to conversion.” No new public routes were added.
+
+Visible CTAs:
+
+- **Book a Strategy Call** → `packages/#builder`
+- **Explore Case Studies** → `case-studies/`
+- **Discuss Your SEO Growth** → `contact/`
+
+Section IDs are unchanged so in-page anchors keep working. Title, meta description, Open Graph, and JSON-LD were left as they were.
 
 ## Copy that also lives elsewhere
 

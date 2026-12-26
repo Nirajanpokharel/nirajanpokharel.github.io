@@ -13,7 +13,7 @@ Config: inline `window.SITE`
 | `growth` | Growth | $350 / month |
 | `scale` | Scale | $500 / month |
 
-Ad spend is paid separately. Final scope is agreed on a free 30-minute call.
+Ad spend is paid separately. Final scope is agreed on a free 30-minute call. The packages lead can mention campaign creative and landing pages when those are the gap. Package names, prices, ticks, add-on IDs, and the plan builder are unchanged.
 
 ## Plan builder (`#builder`)
 

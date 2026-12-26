@@ -9,15 +9,28 @@
 - [AI search optimisation (AEO and GEO)](https://nirajanp.com.np/services/ai-search-optimisation/)
 - [B2B SaaS SEO](https://nirajanp.com.np/services/b2b-saas-seo/)
 - [International SEO](https://nirajanp.com.np/services/international-seo/)
-- [PPC and paid social](https://nirajanp.com.np/services/ppc-paid-social/)
+- [PPC and paid social](https://nirajanp.com.np/services/ppc-paid-social/) — Creative Advertising: ad scripts, creative strategy and paid campaigns
 - [Analytics and tracking](https://nirajanp.com.np/services/analytics-tracking/)
-- [Website design and CMS](https://nirajanp.com.np/services/website-design/)
+- [Website design and CMS](https://nirajanp.com.np/services/website-design/) — Conversion Experiences: landing pages, copywriting and website design
 - [Marketing automation](https://nirajanp.com.np/services/marketing-automation/)
 
 ## Work and guides
 
 - [FigsFlow SaaS SEO case study](https://nirajanp.com.np/case-studies/figsflow-saas-seo/)
 - [SEO vs AEO vs GEO](https://nirajanp.com.np/guides/seo-vs-aeo-vs-geo/)
+
+## Free tools
+
+- [Free tools](https://nirajanp.com.np/tools/)
+- [PageSpeed check](https://nirajanp.com.np/tools/seoaudit/)
+- [Free link extractor](https://nirajanp.com.np/tools/link-extractor/)
+- [SERP snippet preview](https://nirajanp.com.np/tools/serp-preview/)
+- [Title and meta length checker](https://nirajanp.com.np/tools/meta-length/)
+- [UTM builder](https://nirajanp.com.np/tools/utm-builder/)
+- [FAQ schema generator](https://nirajanp.com.np/tools/faq-schema/)
+- [llms.txt generator](https://nirajanp.com.np/tools/llms-txt/)
+- [Landing-page conversion checklist](https://nirajanp.com.np/tools/landing-checklist/)
+- [Keyword-intent sorter](https://nirajanp.com.np/tools/keyword-intent/)
 
 ## About
 

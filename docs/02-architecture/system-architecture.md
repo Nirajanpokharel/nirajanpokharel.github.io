@@ -21,6 +21,15 @@ Visitor
 | `assets/site.js` | Mobile menu, reveal-on-scroll, hash scroll to the builder |
 | `assets/home.js` | Home hero shader, tabs, counters, timezone tool |
 | `assets/builder.js` | Package plan builder |
+| `assets/seoaudit.js` | Browser PageSpeed Insights check |
+| `assets/link-extractor.js` | Single-page link extractor |
+| `assets/serp-preview.js` | SERP snippet preview |
+| `assets/meta-length.js` | Title and meta length checker |
+| `assets/utm-builder.js` | UTM campaign URL builder |
+| `assets/faq-schema.js` | FAQPage JSON-LD generator |
+| `assets/llms-txt.js` | llms.txt draft generator |
+| `assets/landing-checklist.js` | Landing-page conversion checklist |
+| `assets/keyword-intent.js` | Keyword-intent sorter |
 | GTM | Measurement tags configured in Google Tag Manager |
 
 ## What the site does not have

@@ -1,6 +1,6 @@
 # Project overview
 
-This repository is the public website for Nirajan Pokharel, a freelance SEO, AEO, and GEO specialist based in Bhaktapur, Nepal.
+This repository is the public website for Nirajan Pokharel, a freelance SEO, AEO, and GEO specialist based in Bhaktapur, Nepal. The public positioning treats SEO as a customer-acquisition channel for B2B and SaaS businesses: rank where buyers search, and get chosen when they decide.
 
 ## What the project is
 
@@ -11,12 +11,12 @@ This repository is the public website for Nirajan Pokharel, a freelance SEO, AEO
 
 ## Who it is for
 
-B2B and SaaS brands that need organic search, AI-search visibility, paid acquisition, tracking, website work, or marketing automation.
+B2B and SaaS brands that need search visibility to attract high-intent buyers and turn organic discovery into business opportunities. The offer is organised as four pillars on existing URLs: Search Visibility, Creative Advertising, Conversion Experiences, and Growth Intelligence. Supporting work includes AI-search visibility, paid acquisition, ad concepts and scripts, landing-page strategy, tracking, website work, and marketing automation.
 
 ## Main visitor journeys
 
 1. Land on the home page and understand the offer.
-2. Browse services, results, or the SEO vs AEO vs GEO guide.
+2. Browse services, results, the SEO vs AEO vs GEO guide, or the free tools.
 3. Compare packages and build a plan.
 4. Send the plan, or a short message, by WhatsApp or email.
 

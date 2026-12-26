@@ -15,6 +15,7 @@ Use the live catalogue for titles, descriptions, and canonicals:
 | Case studies | [case-studies.md](case-studies.md) |
 | Guides | [guides.md](guides.md) |
 | About, contact, privacy, 404 | [about-contact-privacy-and-404.md](about-contact-privacy-and-404.md) |
+| Free tools | [tools.md](tools.md) |
 
 ## Adding a page
 

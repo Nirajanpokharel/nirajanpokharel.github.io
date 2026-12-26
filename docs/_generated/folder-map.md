@@ -15,6 +15,7 @@ Top-level site folders discovered in the repository:
 - `packages/`
 - `privacy-policy/`
 - `services/`
+- `tools/`
 
 Documentation folders:
 

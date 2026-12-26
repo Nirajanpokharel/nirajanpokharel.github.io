@@ -19,10 +19,12 @@ These values also appear in Person and ProfessionalService JSON-LD, the footer, 
 
 ## Legal
 
-Privacy policy: `/privacy-policy/`. It covers contact messages, the plan builder, and Google Tag Manager.
+Privacy policy: `/privacy-policy/`. It covers contact messages, the plan builder, Google Tag Manager, and the free tools. The PageSpeed check sends the pasted URL to Google PageSpeed Insights. The link extractor may send the pasted URL to cors.dev, Corsfix, or AllOrigins. The other free tools keep pasted text in the visitor’s browser, so the privacy policy was not changed when those pages were added.
 
 Footer year is 2026. Picture credit: mountain and instrument images were made with AI. The About and home portraits are a photograph of Nirajan Pokharel.
 
 ## Voice
 
-Copy is first person, plain English, British spelling (`optimisation`). Keep that voice when you add pages.
+Copy is first person, plain English, British spelling (`optimisation`). Keep that voice when you add pages. Homepage positioning uses the line “Rank where buyers search. Get chosen when they decide.” Creative and conversion lines quoted from the service expansion are “Ads that stop the scroll, tell a story and stay remembered.”, “Landing pages that turn attention into action.” and “One memorable story, from first impression to conversion.”
+
+Do not invent advertising campaign results, clients, awards, or metrics. Distinguish executed work, offered strategy, and collaborated delivery.

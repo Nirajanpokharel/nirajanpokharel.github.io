@@ -21,7 +21,13 @@
 | Packages | `OfferCatalog`, `FAQPage`, breadcrumbs |
 | Service detail | `Service`, `FAQPage`, breadcrumbs |
 | Guide and FigsFlow study | `Article`, breadcrumbs |
+| Free tools hub | `CollectionPage`, `ItemList`, breadcrumbs |
+| Individual free tools | `WebPage`, `SoftwareApplication`, breadcrumbs |
 | 404 | Empty graph, `noindex`, no canonical |
+
+The business-outcome positioning update changed visible copy only. Titles, descriptions, Open Graph, canonicals, and JSON-LD were not edited. Inventory: [URL audit for the positioning update](url-audit-positioning-update.md).
+
+The later Creative Advertising and Conversion Experiences expansion also changed visible body copy and service grouping only. Titles, descriptions, Open Graph, canonicals, JSON-LD, sitemap locs, and existing public URLs stayed frozen.
 
 ## Rules
 

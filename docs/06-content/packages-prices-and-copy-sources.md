@@ -17,7 +17,8 @@ Step-by-step: [changing prices](../07-operations/changing-prices.md).
 
 - WhatsApp prefill text
 - Footer service list
-- Header call to action
+- Header call to action (`Book a Strategy Call`, still linking to `packages/#builder`)
 - Case-study figures on the home page and service pages
+- Four-pillar names and the three creative/conversion lines on home, `/services/`, PPC, and website-design
 
 There is no shared data file for HTML copy. Search the repository before you change a repeated fact.

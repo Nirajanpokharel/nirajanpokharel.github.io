@@ -10,7 +10,7 @@ Allows crawlers and points to the sitemap. If documentation should stay out of s
 
 ## `llms.txt`
 
-A short machine-readable summary for AI assistants. It currently lists services, the FigsFlow study, the guide, packages, about, and contact. It does not list `/`, `/case-studies/`, or `/privacy-policy/`.
+A short machine-readable summary for AI assistants. It currently lists services, the FigsFlow study, the guide, the free tools, packages, about, and contact. It does not list `/`, `/case-studies/`, or `/privacy-policy/`. The PPC and website-design lines may name the Creative Advertising and Conversion Experiences pillars. Those notes do not add URLs.
 
 ## Drift check
 

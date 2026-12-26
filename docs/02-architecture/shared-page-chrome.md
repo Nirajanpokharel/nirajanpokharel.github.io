@@ -8,7 +8,7 @@ Every HTML page repeats the same shell.
 2. Metadata, favicon files, fonts, CSS, JSON-LD
 3. Google Tag Manager `<noscript>` immediately after `<body>`
 4. Skip link
-5. Header with logo, desktop nav, mobile `<details class="menu">`, and **Book a free call**
+5. Header with logo, desktop nav, mobile `<details class="menu">`, and **Book a Strategy Call**
 6. `<main id="main">`
 7. Footer
 8. WhatsApp floating button
@@ -18,7 +18,7 @@ Every HTML page repeats the same shell.
 
 Desktop and mobile menus list Services, Packages, Results, About, and Contact. The current section uses `aria-current="page"`.
 
-The footer lists all service URLs, including B2B SaaS SEO, plus packages, case studies, the guide, about, contact, and privacy.
+The footer lists all service URLs, including B2B SaaS SEO, plus packages, case studies, the guide, free tools, about, contact, and privacy.
 
 ## Header behaviour
 
@@ -26,6 +26,7 @@ The footer lists all service URLs, including B2B SaaS SEO, plus packages, case s
 - Home: fixed header that becomes solid after the hero
 - Below 980px the desktop nav hides and the Menu control appears
 - Below 560px the header call-to-action hides
+- The header call-to-action label is **Book a Strategy Call** and stays on one line
 
 ## When you change chrome
 
