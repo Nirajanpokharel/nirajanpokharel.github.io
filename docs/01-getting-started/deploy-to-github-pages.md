@@ -14,7 +14,7 @@ The short notes in the root README still mention `main`. Confirm the branch in G
 
 ## After publish
 
-1. Open the live home page and one nested page.
+1. Open the live home page, one nested page, `/resources/`, `/tools/`, and one tool page. Hover Resources and confirm Tools, Checklists, Blogs, and Case studies appear.
 2. Confirm Tag Manager loads (`GTM-ND86D336`).
 3. Submit `sitemap.xml` in Google Search Console and Bing Webmaster Tools.
 4. Test a few URLs in Google’s Rich Results Test.

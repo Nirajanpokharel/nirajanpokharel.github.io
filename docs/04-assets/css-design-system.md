@@ -22,7 +22,9 @@ Brand values live on `:root` in `site.css`. The reference list is in [design tok
 
 Common classes: `.band`, `.wrap`, `.h2`, `.lead`, `.btn` with `.p` `.d` `.s` `.inv`, `.grain`, `.card`, `.faq` / `details.q`, `.pk`, `.cta`, `footer.site`, `.wa`, `.rv`.
 
-Free-tool pages also use `.toolform`, `.scores`, `.auditlist`, `.linkgrid`, `.linklist`, `.serpbox`, `.lengrid`, `.faqpair`, `.codeout`, `.checklist`, and `.intenttable` in `assets/site.css`.
+Free-tool pages also use `.toolform`, `.toolform.wide`, `.scores`, `.auditlist`, `.linkgrid`, `.linklist`, `.serpbox`, `.lengrid`, `.faqpair`, `.codeout`, `.checklist`, `.intenttable`, `.snaplist`, `.querypage`, `.ogcard`, `.hreflangrow`, and `.trackrow` in `assets/site.css`. `.codeout` wraps long lines so tool output stays readable on a narrow screen.
+
+The Resources menu uses `.navdrop`, `.navdrop-menu`, and `.menu nav a.sub`. The dropdown opens on hover, focus, or `.open`.
 
 Four-pillar presentation uses `.pillars`, `.pillar`, `.sayline`, `.pgroup`, `.story`, `.caps`, and `.honour` in `assets/site.css`. Homepage service groups also use `.svc .phead` in `assets/home.css`.
 

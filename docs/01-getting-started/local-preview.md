@@ -16,7 +16,9 @@ Open `http://127.0.0.1:8765/`.
 - A nested page such as `/services/seo/`
 - `/packages/` plan builder
 - `/privacy-policy/`
-- `/tools/` and each tool URL under `/tools/`, including `/tools/seoaudit/` and `/tools/link-extractor/`
+- `/resources/`, then the Resources menu on desktop and in the mobile Menu
+- `/tools/` and each of the seventeen tool URLs listed in [free tools](../03-pages/tools.md), including `/tools/seoaudit/`, `/tools/link-extractor/`, and `/tools/on-page/`
+- `/checklists/` and `/blogs/`, including one checklist and one article
 - A missing URL, which should show `404.html` on GitHub Pages
 
 Google Tag Manager loads from `googletagmanager.com`. Local preview still requests that script if the network allows it.

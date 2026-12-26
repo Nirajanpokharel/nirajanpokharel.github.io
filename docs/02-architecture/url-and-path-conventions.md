@@ -13,7 +13,7 @@ Pretty URLs use a folder and `index.html`:
 
 There is no `/guides/` index page. The only guide lives at `/guides/seo-vs-aeo-vs-geo/`.
 
-Free tools use `/tools/` and one folder per tool, including `/tools/seoaudit/`, `/tools/link-extractor/`, `/tools/serp-preview/`, `/tools/meta-length/`, `/tools/utm-builder/`, `/tools/faq-schema/`, `/tools/llms-txt/`, `/tools/landing-checklist/`, and `/tools/keyword-intent/`.
+Free tools use `/tools/` and one folder per tool, including `/tools/seoaudit/`, `/tools/link-extractor/`, `/tools/serp-preview/`, `/tools/meta-length/`, `/tools/utm-builder/`, `/tools/faq-schema/`, `/tools/llms-txt/`, `/tools/landing-checklist/`, `/tools/keyword-intent/`, `/tools/on-page/`, `/tools/query-map/`, `/tools/redirect-map/`, `/tools/robots-txt/`, `/tools/og-preview/`, `/tools/hreflang/`, `/tools/answer-check/`, and `/tools/tracking-plan/`.
 
 ## Relative asset paths
 

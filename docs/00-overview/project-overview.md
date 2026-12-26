@@ -16,7 +16,7 @@ B2B and SaaS brands that need search visibility to attract high-intent buyers an
 ## Main visitor journeys
 
 1. Land on the home page and understand the offer.
-2. Browse services, results, the SEO vs AEO vs GEO guide, or the free tools.
+2. Browse services, or open Resources for tools, checklists, blogs, and case studies.
 3. Compare packages and build a plan.
 4. Send the plan, or a short message, by WhatsApp or email.
 

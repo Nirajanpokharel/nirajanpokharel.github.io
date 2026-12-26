@@ -14,8 +14,11 @@ Use the live catalogue for titles, descriptions, and canonicals:
 | Packages | [packages-and-plan-builder.md](packages-and-plan-builder.md) |
 | Case studies | [case-studies.md](case-studies.md) |
 | Guides | [guides.md](guides.md) |
+| Resources | [resources.md](resources.md) and [resources-section.md](resources-section.md) |
+| Checklists | [checklists.md](checklists.md) and [checklists-section.md](checklists-section.md) |
+| Blogs | [blogs.md](blogs.md) and [blogs-section.md](blogs-section.md) |
 | About, contact, privacy, 404 | [about-contact-privacy-and-404.md](about-contact-privacy-and-404.md) |
-| Free tools | [tools.md](tools.md) |
+| Free tools | [tools.md](tools.md) and [tools-section.md](tools-section.md) |
 
 ## Adding a page
 

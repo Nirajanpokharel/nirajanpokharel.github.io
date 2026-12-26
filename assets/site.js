@@ -7,6 +7,20 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
   }
 
+  const drop = document.querySelector('.navdrop');
+  if (drop) {
+    const trigger = drop.querySelector(':scope > a');
+    const setOpen = open => {
+      drop.classList.toggle('open', open);
+      if (trigger) trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    drop.addEventListener('mouseenter', () => setOpen(true));
+    drop.addEventListener('mouseleave', () => setOpen(false));
+    drop.addEventListener('focusin', () => setOpen(true));
+    drop.addEventListener('focusout', e => { if (!drop.contains(e.relatedTarget)) setOpen(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+  }
+
   document.querySelectorAll('.band .h2, .band .grid3 > *, .band .steps > li, .band .cta > *, .band .pk > *').forEach(el => {
     if (el.closest('.hero, .phero, #builder')) return;
     el.classList.add('rv');

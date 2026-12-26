@@ -24,6 +24,11 @@
   case-studies/index.html
   case-studies/<study-slug>/index.html
   guides/<guide-slug>/index.html
+  resources/index.html
+  checklists/index.html
+  checklists/<checklist-slug>/index.html
+  blogs/index.html
+  blogs/<article-slug>/index.html
   tools/index.html
   tools/seoaudit/index.html
   tools/link-extractor/index.html
@@ -34,6 +39,14 @@
   tools/llms-txt/index.html
   tools/landing-checklist/index.html
   tools/keyword-intent/index.html
+  tools/on-page/index.html
+  tools/query-map/index.html
+  tools/redirect-map/index.html
+  tools/robots-txt/index.html
+  tools/og-preview/index.html
+  tools/hreflang/index.html
+  tools/answer-check/index.html
+  tools/tracking-plan/index.html
   assets/
     site.css
     site.js
@@ -49,6 +62,15 @@
     llms-txt.js
     landing-checklist.js
     keyword-intent.js
+    on-page.js
+    query-map.js
+    redirect-map.js
+    robots-txt.js
+    og-preview.js
+    hreflang.js
+    answer-check.js
+    tracking-plan.js
+    checklist.js
     fonts/
     img/
 ```

@@ -30,7 +30,7 @@ Redirects: none. This is a static GitHub Pages site. Unknown paths are served by
 
 Non-indexable: `/404.html` (`404.html`), `robots` = `noindex`, no canonical.
 
-`sitemap.xml` lists the 17 indexable URLs above. `robots.txt` allows `/` and points to `https://nirajanp.com.np/sitemap.xml`.
+At the time of that audit, `sitemap.xml` listed the 17 indexable URLs above. `robots.txt` allows `/` and points to `https://nirajanp.com.np/sitemap.xml`. The live sitemap now also lists the free-tool URLs; see the later section below.
 
 ## What the positioning update was allowed to change
 
@@ -54,5 +54,9 @@ A post-edit comparison of HTML files, canonicals, titles, meta descriptions, Ope
 ## Later pillar expansion
 
 A later Creative Advertising and Conversion Experiences expansion regrouped services on `/` and `/services/` and expanded copy on `/services/ppc-paid-social/` and `/services/website-design/`. Public URLs, canonicals, titles, meta descriptions, Open Graph, JSON-LD, sitemap locs, and `robots.txt` stayed frozen. No new HTML routes were added.
+
+## Later free tools
+
+Free-tool pages were added after that audit. They did not rename existing service URLs. Later resource pages added `/resources/`, `/checklists/`, and `/blogs/`, and header navigation changed from Results to Resources. The live sitemap now lists 44 URLs. The current inventory is in [`docs/_generated/url-map.md`](../_generated/url-map.md). Behaviour notes are in [free tools](../03-pages/tools.md) and [resources](../03-pages/resources.md).
 
 See also [metadata, canonicals, and schema](metadata-canonicals-and-schema.md) and [sitemap, robots, and llms.txt](sitemap-robots-and-llms.md).

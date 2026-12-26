@@ -14,7 +14,7 @@
 2. Copy the shell from a page at the same depth so asset prefixes stay correct.
 3. Set title, description, canonical, Open Graph, JSON-LD, H1, and breadcrumbs.
 4. Install the same GTM snippets used on the other pages.
-5. Link the page from the right hub, footer, sitemap, and `llms.txt`.
+5. Link the page from the right hub, footer, sitemap, and `llms.txt`. A new free tool also needs a matching script in `assets/`, a hub card, and a note in [tools.md](../03-pages/tools.md). Tool pages sit two folders deep, so asset prefixes are `../../`.
 6. Run `python scripts/sync-docs.py`.
 
 The sync will:

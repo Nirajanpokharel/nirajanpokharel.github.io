@@ -16,8 +16,16 @@ These pages sit beside the four service pillars. They do not replace service URL
 | `tools/llms-txt/index.html` | `/tools/llms-txt/` | `assets/llms-txt.js` |
 | `tools/landing-checklist/index.html` | `/tools/landing-checklist/` | `assets/landing-checklist.js` |
 | `tools/keyword-intent/index.html` | `/tools/keyword-intent/` | `assets/keyword-intent.js` |
+| `tools/on-page/index.html` | `/tools/on-page/` | `assets/on-page.js` |
+| `tools/query-map/index.html` | `/tools/query-map/` | `assets/query-map.js` |
+| `tools/redirect-map/index.html` | `/tools/redirect-map/` | `assets/redirect-map.js` |
+| `tools/robots-txt/index.html` | `/tools/robots-txt/` | `assets/robots-txt.js` |
+| `tools/og-preview/index.html` | `/tools/og-preview/` | `assets/og-preview.js` |
+| `tools/hreflang/index.html` | `/tools/hreflang/` | `assets/hreflang.js` |
+| `tools/answer-check/index.html` | `/tools/answer-check/` | `assets/answer-check.js` |
+| `tools/tracking-plan/index.html` | `/tools/tracking-plan/` | `assets/tracking-plan.js` |
 
-The hub lists all nine tools and still names the PageSpeed check and the free link extractor. Header navigation stays Services, Packages, Results, About, Contact. The footer More list links to `/tools/` on every page.
+The hub lists all seventeen tools and still names the PageSpeed check and the free link extractor. Header navigation lists Services, Packages, Resources, About, Contact. Hovering Resources opens Tools, Checklists, Blogs, and Case studies. The footer More list links to `/resources/`, `/tools/`, `/checklists/`, and `/blogs/` on every page. The tools hub also links to those related resource pages.
 
 ## PageSpeed check
 
@@ -35,9 +43,15 @@ A browser cannot usually fetch another site’s HTML because of CORS. Same-origi
 
 The pasted URL is sent to the helper from the visitor’s browser. This website does not receive it on a server. The extractor page and the privacy policy disclose that.
 
+## On-page snapshot
+
+The visitor pastes one landing-page URL. The tool uses the same retrieval path as the link extractor, then lists the published title, meta description, robots value, canonical, H1s, Open Graph tags, Twitter card, `html` lang, and JSON-LD types. Missing tags are shown as not published. If HTML cannot be retrieved, the page shows an error and does not invent tags. This is a snapshot of published tags, not a rankings review.
+
+The pasted URL is sent to cors.dev, Corsfix, or AllOrigins from the visitor’s browser when the page is not on this website. The snapshot page and the privacy policy disclose that.
+
 ## Browser-only tools
 
-These seven tools do not fetch a page, do not use an API key, and do not send pasted text off the visitor’s browser.
+These tools do not fetch a third-party page through a CORS helper, do not use an API key, and keep pasted text in the visitor’s browser. The Open Graph preview requests a remote image only when the visitor enters an image URL.
 
 ### SERP snippet preview
 
@@ -66,6 +80,34 @@ The visitor ticks checks for offer, headline, proof, objections, call to action,
 ### Keyword-intent sorter
 
 The visitor pastes keywords, one per line. Each line is labelled informational, commercial, transactional, or navigational with a visible rule. The visitor can correct a label. Rules run in this order: navigational, transactional, commercial, then informational. If no stronger signal matches, the keyword is treated as informational.
+
+### Search Console query mapper
+
+The visitor pastes rows or uploads a CSV. Accepted forms include a header with Query and Page columns, or `query, page` lines. Clicks, impressions, and position are kept when those columns exist. The mapper groups queries by page and flags a query that appears on more than one URL. Intent labels use the same rules as the keyword-intent sorter. The file is read in the browser and is not uploaded to this website.
+
+### Redirect map builder
+
+The visitor pastes old URLs and new URLs, one per line, in the same order. The lists must have the same number of `http` or `https` URLs. The tool pairs them, flags identical pairs, and offers copy or CSV download. It does not install redirects on a server or CMS.
+
+### robots.txt helper
+
+The visitor chooses Allow all crawlers, or Allow all then disallow listed paths, and can add a sitemap URL. The draft can be copied or downloaded. If a listed path is `/`, the tool warns that `Disallow: /` would block the whole site. The helper does not publish the file.
+
+### Open Graph preview
+
+The visitor types a title, description, page URL, and optional image URL. The page draws a share-card preview. Networks crop images and rewrite titles, so this is a planning check. If an image URL is entered, the browser requests that image.
+
+### hreflang planner
+
+The visitor adds market URLs and language codes such as `en-GB`. An optional x-default URL can be added. Duplicate codes or URLs are rejected. The planner writes the same alternate tags for the visitor to copy onto each matching page. It does not check the live pages.
+
+### Answer-first copy check
+
+The visitor pastes a question heading and an opening paragraph. The check looks at whether the heading reads as a question, whether the first sentence is a short answer, whether it reuses key words from the heading, and whether it only repeats the question. It does not test Google, ChatGPT, or any other assistant, and it does not score citations.
+
+### Tracking plan sheet
+
+The sheet starts with enquiry, demo request, and purchase. The visitor can add events. Each used row needs a conversion name, a GA4 event, and where it fires. The plan can be copied as a markdown table. The sheet does not install tags and does not connect to Google Analytics.
 
 ## After results
 

@@ -7,8 +7,8 @@ do_not_edit: true
 
 - `CNAME`: `nirajanp.com.np`
 - Canonical base detected from HTML: `https://nirajanp.com.np/`
-- Sitemap URLs: **27**
-- `llms.txt` links: **24**
+- Sitemap URLs: **44**
+- `llms.txt` links: **43**
 
 ## Indexable pages missing from `sitemap.xml`
 
@@ -21,7 +21,6 @@ do_not_edit: true
 ## Indexable pages missing from `llms.txt`
 
 - index.html → https://nirajanp.com.np/
-- case-studies/index.html → https://nirajanp.com.np/case-studies/
 - privacy-policy/index.html → https://nirajanp.com.np/privacy-policy/
 
 ## Sitemap
@@ -53,3 +52,20 @@ do_not_edit: true
 - https://nirajanp.com.np/tools/llms-txt/
 - https://nirajanp.com.np/tools/landing-checklist/
 - https://nirajanp.com.np/tools/keyword-intent/
+- https://nirajanp.com.np/tools/on-page/
+- https://nirajanp.com.np/tools/query-map/
+- https://nirajanp.com.np/tools/redirect-map/
+- https://nirajanp.com.np/tools/robots-txt/
+- https://nirajanp.com.np/tools/og-preview/
+- https://nirajanp.com.np/tools/hreflang/
+- https://nirajanp.com.np/tools/answer-check/
+- https://nirajanp.com.np/tools/tracking-plan/
+- https://nirajanp.com.np/resources/
+- https://nirajanp.com.np/checklists/
+- https://nirajanp.com.np/checklists/seo-launch/
+- https://nirajanp.com.np/checklists/tracking/
+- https://nirajanp.com.np/checklists/international-seo/
+- https://nirajanp.com.np/checklists/answer-first/
+- https://nirajanp.com.np/blogs/
+- https://nirajanp.com.np/blogs/search-console-query-map/
+- https://nirajanp.com.np/blogs/landing-page-before-traffic/

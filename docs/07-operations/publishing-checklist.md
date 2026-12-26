@@ -1,6 +1,6 @@
 # Publishing checklist
 
-- [ ] Local preview of home, one service, packages, privacy, and a missing URL
+- [ ] Local preview of home, one service, packages, privacy, `/tools/`, a sample tool page, and a missing URL
 - [ ] Canonical host matches `CNAME`, sitemap, robots, and `llms.txt`
 - [ ] New or removed pages are linked in nav or footer as intended
 - [ ] `sitemap.xml` `lastmod` values are current

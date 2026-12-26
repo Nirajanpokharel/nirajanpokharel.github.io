@@ -45,7 +45,7 @@ Honest limits: campaign management and website build are documented executed wor
 
 ## Service count
 
-The home page and services hub now present four pillars and all eight service URLs, including B2B SaaS SEO. Footer destinations stay the same, with `/tools/` added to the More list. The services hub also links to the free tools, including the PageSpeed check, the link extractor, and the snippet, schema, and conversion helpers.
+The home page and services hub now present four pillars and all eight service URLs, including B2B SaaS SEO. Footer destinations stay the same, with Resources, free tools, checklists, and blogs added to the More list. The services hub also links to `/resources/` and the free tools, including the PageSpeed check, the link extractor, the on-page snapshot, and helpers for snippets, redirects, hreflang, and tracking plans.
 
 ## New service checklist
 

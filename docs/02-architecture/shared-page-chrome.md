@@ -16,9 +16,11 @@ Every HTML page repeats the same shell.
 
 ## Navigation
 
-Desktop and mobile menus list Services, Packages, Results, About, and Contact. The current section uses `aria-current="page"`.
+Desktop and mobile menus list Services, Packages, Resources, About, and Contact. The current section uses `aria-current="page"`. Resource pages, including tools, checklists, blogs, guides, and case studies, mark Resources as current.
 
-The footer lists all service URLs, including B2B SaaS SEO, plus packages, case studies, the guide, free tools, about, contact, and privacy.
+On a computer, hovering or focusing **Resources** opens Tools, Checklists, Blogs, and Case studies. Clicking **Resources** opens `/resources/`. On a phone, Menu lists Resources and those four destinations.
+
+The footer lists all service URLs, including B2B SaaS SEO, plus packages, resources, free tools, checklists, blogs, case studies, the guide, about, contact, and privacy.
 
 ## Header behaviour
 
@@ -27,6 +29,7 @@ The footer lists all service URLs, including B2B SaaS SEO, plus packages, case s
 - Below 980px the desktop nav hides and the Menu control appears
 - Below 560px the header call-to-action hides
 - The header call-to-action label is **Book a Strategy Call** and stays on one line
+- `site.js` opens the Resources menu on hover, focus, and `.open`, and closes it on mouse leave, focus leave, and Escape
 
 ## When you change chrome
 

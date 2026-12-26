@@ -20,6 +20,7 @@ Styles: `assets/site.css`, `assets/home.css`
 | `#process` | Four-stage ridge graphic |
 | `#first-30-days` | Goal chips that change the week plan |
 | `#ai-and-me` | Model-assisted vs human-reviewed work |
+| `#resources` | Free tools, checklists, blogs, and case studies |
 | `#packages` | Starter, Growth, Scale |
 | `#time-zones` | 09:00–17:00 Nepal converted into a chosen city |
 | `#about` | Short biography beside the portrait |
@@ -37,7 +38,7 @@ Styles: `assets/site.css`, `assets/home.css`
 
 The hero headline is “Rank where buyers search. Get chosen when they decide.” Supporting copy treats SEO as a customer-acquisition channel for B2B and SaaS brands. The mountain remains the visual journey; services and outcomes stay explicit.
 
-The services section presents four pillars on the existing URLs: Search Visibility, Creative Advertising, Conversion Experiences, and Growth Intelligence. Visible lines include “Ads that stop the scroll, tell a story and stay remembered.”, “Landing pages that turn attention into action.” and “One memorable story, from first impression to conversion.” No new public routes were added.
+The services section presents four pillars on the existing URLs: Search Visibility, Creative Advertising, Conversion Experiences, and Growth Intelligence. Visible lines include “Ads that stop the scroll, tell a story and stay remembered.”, “Landing pages that turn attention into action.” and “One memorable story, from first impression to conversion.” The later `#resources` band links to `/tools/`, `/checklists/`, `/blogs/`, and `/case-studies/` so visitors can reach the free resources without hunting through the footer.
 
 Visible CTAs:
 

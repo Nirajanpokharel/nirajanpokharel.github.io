@@ -19,7 +19,7 @@ These values also appear in Person and ProfessionalService JSON-LD, the footer, 
 
 ## Legal
 
-Privacy policy: `/privacy-policy/`. It covers contact messages, the plan builder, Google Tag Manager, and the free tools. The PageSpeed check sends the pasted URL to Google PageSpeed Insights. The link extractor may send the pasted URL to cors.dev, Corsfix, or AllOrigins. The other free tools keep pasted text in the visitor’s browser, so the privacy policy was not changed when those pages were added.
+Privacy policy: `/privacy-policy/`. It covers contact messages, the plan builder, Google Tag Manager, the free tools, and the checklists. The PageSpeed check sends the pasted URL to Google PageSpeed Insights. The link extractor and the on-page snapshot may send the pasted URL to cors.dev, Corsfix, or AllOrigins. The Open Graph preview requests an image only if the visitor enters an image URL. The other free tools keep pasted text in the visitor’s browser. Checklist ticks stay in `localStorage`.
 
 Footer year is 2026. Picture credit: mountain and instrument images were made with AI. The About and home portraits are a photograph of Nirajan Pokharel.
 

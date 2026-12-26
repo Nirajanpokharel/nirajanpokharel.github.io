@@ -16,8 +16,22 @@
 
 ## Work and guides
 
+- [Resources](https://nirajanp.com.np/resources/)
+- [Case studies](https://nirajanp.com.np/case-studies/)
 - [FigsFlow SaaS SEO case study](https://nirajanp.com.np/case-studies/figsflow-saas-seo/)
+- [Blogs](https://nirajanp.com.np/blogs/)
 - [SEO vs AEO vs GEO](https://nirajanp.com.np/guides/seo-vs-aeo-vs-geo/)
+- [Map Search Console queries to landing pages](https://nirajanp.com.np/blogs/search-console-query-map/)
+- [What to check before you send traffic](https://nirajanp.com.np/blogs/landing-page-before-traffic/)
+
+## Checklists
+
+- [Checklists](https://nirajanp.com.np/checklists/)
+- [SEO launch checklist](https://nirajanp.com.np/checklists/seo-launch/)
+- [Tracking checklist](https://nirajanp.com.np/checklists/tracking/)
+- [International SEO checklist](https://nirajanp.com.np/checklists/international-seo/)
+- [Answer-first content checklist](https://nirajanp.com.np/checklists/answer-first/)
+- [Landing-page conversion checklist](https://nirajanp.com.np/tools/landing-checklist/)
 
 ## Free tools
 
@@ -31,6 +45,14 @@
 - [llms.txt generator](https://nirajanp.com.np/tools/llms-txt/)
 - [Landing-page conversion checklist](https://nirajanp.com.np/tools/landing-checklist/)
 - [Keyword-intent sorter](https://nirajanp.com.np/tools/keyword-intent/)
+- [On-page snapshot](https://nirajanp.com.np/tools/on-page/)
+- [Search Console query mapper](https://nirajanp.com.np/tools/query-map/)
+- [Redirect map builder](https://nirajanp.com.np/tools/redirect-map/)
+- [robots.txt helper](https://nirajanp.com.np/tools/robots-txt/)
+- [Open Graph preview](https://nirajanp.com.np/tools/og-preview/)
+- [hreflang planner](https://nirajanp.com.np/tools/hreflang/)
+- [Answer-first copy check](https://nirajanp.com.np/tools/answer-check/)
+- [Tracking plan sheet](https://nirajanp.com.np/tools/tracking-plan/)
 
 ## About
 

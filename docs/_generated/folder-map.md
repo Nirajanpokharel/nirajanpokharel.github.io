@@ -9,11 +9,14 @@ Top-level site folders discovered in the repository:
 
 - `about/`
 - `assets/`
+- `blogs/`
 - `case-studies/`
+- `checklists/`
 - `contact/`
 - `guides/`
 - `packages/`
 - `privacy-policy/`
+- `resources/`
 - `services/`
 - `tools/`
 

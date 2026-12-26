@@ -30,6 +30,14 @@ Visitor
 | `assets/llms-txt.js` | llms.txt draft generator |
 | `assets/landing-checklist.js` | Landing-page conversion checklist |
 | `assets/keyword-intent.js` | Keyword-intent sorter |
+| `assets/on-page.js` | On-page snapshot |
+| `assets/query-map.js` | Search Console query mapper |
+| `assets/redirect-map.js` | Redirect map builder |
+| `assets/robots-txt.js` | robots.txt helper |
+| `assets/og-preview.js` | Open Graph preview |
+| `assets/hreflang.js` | hreflang planner |
+| `assets/answer-check.js` | Answer-first copy check |
+| `assets/tracking-plan.js` | Tracking plan sheet |
 | GTM | Measurement tags configured in Google Tag Manager |
 
 ## What the site does not have

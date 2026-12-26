@@ -33,8 +33,12 @@ If you use a different address, replace `https://nirajanp.com.np/` in all `.html
 | Home page | `index.html` |
 | Service pages | `services/` |
 | Packages and plan builder | `packages/index.html`, `assets/builder.js` |
+| Resources hub | `resources/` |
 | Case studies | `case-studies/` |
 | Guides | `guides/` |
+| Blogs | `blogs/` |
+| Checklists | `checklists/` |
+| Free tools | `tools/` and the matching scripts in `assets/` |
 | Colours, type and components | `assets/site.css` (the brand colours are at the top) |
 | Home page sections and motion | `assets/home.css`, `assets/home.js` |
 | Pictures | `assets/img/` |
