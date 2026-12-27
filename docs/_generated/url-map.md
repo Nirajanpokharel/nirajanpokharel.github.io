@@ -7,8 +7,8 @@ do_not_edit: true
 
 - `CNAME`: `nirajanp.com.np`
 - Canonical base detected from HTML: `https://nirajanp.com.np/`
-- Sitemap URLs: **44**
-- `llms.txt` links: **43**
+- Sitemap URLs: **45**
+- `llms.txt` links: **44**
 
 ## Indexable pages missing from `sitemap.xml`
 
@@ -37,6 +37,7 @@ do_not_edit: true
 - https://nirajanp.com.np/packages/
 - https://nirajanp.com.np/case-studies/
 - https://nirajanp.com.np/case-studies/figsflow-saas-seo/
+- https://nirajanp.com.np/case-studies/hreflang-multi-region-saas/
 - https://nirajanp.com.np/about/
 - https://nirajanp.com.np/contact/
 - https://nirajanp.com.np/privacy-policy/

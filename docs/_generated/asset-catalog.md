@@ -15,6 +15,7 @@ do_not_edit: true
 | `assets/faq-schema.js` | javascript | 3847 |
 | `assets/home.css` | css | 16142 |
 | `assets/home.js` | javascript | 12537 |
+| `assets/hreflang-case.js` | javascript | 2780 |
 | `assets/hreflang.js` | javascript | 4874 |
 | `assets/keyword-intent.js` | javascript | 4816 |
 | `assets/landing-checklist.js` | javascript | 1620 |
@@ -28,7 +29,7 @@ do_not_edit: true
 | `assets/robots-txt.js` | javascript | 3650 |
 | `assets/seoaudit.js` | javascript | 7792 |
 | `assets/serp-preview.js` | javascript | 2690 |
-| `assets/site.css` | css | 27818 |
+| `assets/site.css` | css | 32763 |
 | `assets/site.js` | javascript | 2118 |
 | `assets/tracking-plan.js` | javascript | 4314 |
 | `assets/utm-builder.js` | javascript | 3161 |

@@ -30,6 +30,8 @@ Four-pillar presentation uses `.pillars`, `.pillar`, `.sayline`, `.pgroup`, `.st
 
 Inner heroes use `.phero`. Picture heroes add `.pic`. The About hero also uses `.aboutpic` so the portrait stays framed on the right.
 
+The long hreflang case study uses `.study-page`, `.studynav`, `.study-two`, `.studycode`, `.studyblk`, `.studybars`, `.studychart`, and related table styles in `assets/site.css`. Those rules are scoped to the study page so other pages keep the existing layout.
+
 ## Motion
 
 Reveal animations run only when `html` has class `js` and the visitor has not requested reduced motion. Print styles hide the header, menu, and WhatsApp button.

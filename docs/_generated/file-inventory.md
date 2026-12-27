@@ -7,19 +7,19 @@ do_not_edit: true
 
 Complete project file list, excluding `.git` and editor internals.
 
-- Files: **200**
-- Total bytes: **3132050**
+- Files: **203**
+- Total bytes: **3188661**
 
 ## Counts by kind
 
 | Kind | Files |
 | --- | ---: |
 | css | 2 |
-| documentation | 92 |
+| documentation | 93 |
 | font | 3 |
-| html | 45 |
+| html | 46 |
 | image | 25 |
-| javascript | 21 |
+| javascript | 22 |
 | other | 2 |
 | site-config | 8 |
 | tooling | 2 |
@@ -45,6 +45,7 @@ Complete project file list, excluding `.git` and editor internals.
 | `assets/fonts/OFL-Manrope.txt` | other | 4387 |
 | `assets/home.css` | css | 16142 |
 | `assets/home.js` | javascript | 12537 |
+| `assets/hreflang-case.js` | javascript | 2780 |
 | `assets/hreflang.js` | javascript | 4874 |
 | `assets/img/armillary-1100.webp` | image | 102846 |
 | `assets/img/armillary-640.webp` | image | 34468 |
@@ -79,7 +80,7 @@ Complete project file list, excluding `.git` and editor internals.
 | `assets/robots-txt.js` | javascript | 3650 |
 | `assets/seoaudit.js` | javascript | 7792 |
 | `assets/serp-preview.js` | javascript | 2690 |
-| `assets/site.css` | css | 27818 |
+| `assets/site.css` | css | 32763 |
 | `assets/site.js` | javascript | 2118 |
 | `assets/tracking-plan.js` | javascript | 4314 |
 | `assets/utm-builder.js` | javascript | 3161 |
@@ -87,7 +88,8 @@ Complete project file list, excluding `.git` and editor internals.
 | `blogs/landing-page-before-traffic/index.html` | html | 12616 |
 | `blogs/search-console-query-map/index.html` | html | 12633 |
 | `case-studies/figsflow-saas-seo/index.html` | html | 15418 |
-| `case-studies/index.html` | html | 11362 |
+| `case-studies/hreflang-multi-region-saas/index.html` | html | 43927 |
+| `case-studies/index.html` | html | 11962 |
 | `checklists/answer-first/index.html` | html | 13341 |
 | `checklists/index.html` | html | 12094 |
 | `checklists/international-seo/index.html` | html | 13233 |
@@ -99,21 +101,22 @@ Complete project file list, excluding `.git` and editor internals.
 | `docs/00-overview/project-overview.md` | documentation | 1915 |
 | `docs/01-getting-started/custom-domain.md` | documentation | 855 |
 | `docs/01-getting-started/deploy-to-github-pages.md` | documentation | 1152 |
-| `docs/01-getting-started/local-preview.md` | documentation | 1014 |
-| `docs/02-architecture/folder-structure.md` | documentation | 2427 |
+| `docs/01-getting-started/local-preview.md` | documentation | 1118 |
+| `docs/02-architecture/folder-structure.md` | documentation | 2448 |
 | `docs/02-architecture/shared-page-chrome.md` | documentation | 1638 |
 | `docs/02-architecture/system-architecture.md` | documentation | 2220 |
 | `docs/02-architecture/url-and-path-conventions.md` | documentation | 1583 |
 | `docs/03-pages/about-contact-privacy-and-404.md` | documentation | 1681 |
 | `docs/03-pages/blogs-section.md` | documentation | 792 |
 | `docs/03-pages/blogs.md` | documentation | 739 |
-| `docs/03-pages/case-studies.md` | documentation | 1054 |
+| `docs/03-pages/case-studies.md` | documentation | 2550 |
 | `docs/03-pages/catalog/about.md` | documentation | 975 |
 | `docs/03-pages/catalog/blogs-landing-page-before-traffic.md` | documentation | 1043 |
 | `docs/03-pages/catalog/blogs-search-console-query-map.md` | documentation | 1068 |
 | `docs/03-pages/catalog/blogs.md` | documentation | 896 |
 | `docs/03-pages/catalog/case-studies-figsflow-saas-seo.md` | documentation | 1133 |
-| `docs/03-pages/catalog/case-studies.md` | documentation | 936 |
+| `docs/03-pages/catalog/case-studies-hreflang-multi-region-saas.md` | documentation | 1250 |
+| `docs/03-pages/catalog/case-studies.md` | documentation | 967 |
 | `docs/03-pages/catalog/checklists-answer-first.md` | documentation | 1061 |
 | `docs/03-pages/catalog/checklists-international-seo.md` | documentation | 1056 |
 | `docs/03-pages/catalog/checklists-seo-launch.md` | documentation | 1028 |
@@ -160,18 +163,18 @@ Complete project file list, excluding `.git` and editor internals.
 | `docs/03-pages/packages-and-plan-builder.md` | documentation | 1330 |
 | `docs/03-pages/page-index.md` | documentation | 1099 |
 | `docs/03-pages/resources-section.md` | documentation | 718 |
-| `docs/03-pages/resources.md` | documentation | 894 |
-| `docs/03-pages/service-pages.md` | documentation | 2804 |
+| `docs/03-pages/resources.md` | documentation | 1003 |
+| `docs/03-pages/service-pages.md` | documentation | 3013 |
 | `docs/03-pages/tools-section.md` | documentation | 1857 |
 | `docs/03-pages/tools.md` | documentation | 9060 |
 | `docs/04-assets/catalog/fonts.md` | documentation | 438 |
 | `docs/04-assets/catalog/img.md` | documentation | 1165 |
-| `docs/04-assets/catalog/root-files.md` | documentation | 1048 |
-| `docs/04-assets/css-design-system.md` | documentation | 1736 |
+| `docs/04-assets/catalog/root-files.md` | documentation | 1089 |
+| `docs/04-assets/css-design-system.md` | documentation | 1998 |
 | `docs/04-assets/images-and-fonts.md` | documentation | 1502 |
-| `docs/04-assets/javascript.md` | documentation | 5181 |
-| `docs/05-seo/metadata-canonicals-and-schema.md` | documentation | 2612 |
-| `docs/05-seo/sitemap-robots-and-llms.md` | documentation | 1157 |
+| `docs/04-assets/javascript.md` | documentation | 5448 |
+| `docs/05-seo/metadata-canonicals-and-schema.md` | documentation | 2610 |
+| `docs/05-seo/sitemap-robots-and-llms.md` | documentation | 1224 |
 | `docs/05-seo/url-audit-positioning-update.md` | documentation | 4570 |
 | `docs/06-content/brand-contact-and-legal.md` | documentation | 1868 |
 | `docs/06-content/packages-prices-and-copy-sources.md` | documentation | 1086 |
@@ -191,12 +194,12 @@ Complete project file list, excluding `.git` and editor internals.
 | `favicon.ico` | image | 7290 |
 | `guides/seo-vs-aeo-vs-geo/index.html` | html | 14982 |
 | `index.html` | html | 39396 |
-| `llms.txt` | site-config | 3359 |
+| `llms.txt` | site-config | 3467 |
 | `og.jpg` | image | 135124 |
 | `packages/index.html` | html | 22980 |
 | `privacy-policy/index.html` | html | 12042 |
 | `README.md` | site-config | 3653 |
-| `resources/index.html` | html | 11596 |
+| `resources/index.html` | html | 11640 |
 | `robots.txt` | site-config | 122 |
 | `scripts/sync-docs.cmd` | tooling | 82 |
 | `scripts/sync-docs.py` | tooling | 29199 |
@@ -204,12 +207,12 @@ Complete project file list, excluding `.git` and editor internals.
 | `services/analytics-tracking/index.html` | html | 17159 |
 | `services/b2b-saas-seo/index.html` | html | 15155 |
 | `services/index.html` | html | 17732 |
-| `services/international-seo/index.html` | html | 17474 |
+| `services/international-seo/index.html` | html | 17708 |
 | `services/marketing-automation/index.html` | html | 16877 |
 | `services/ppc-paid-social/index.html` | html | 19813 |
 | `services/seo/index.html` | html | 17492 |
 | `services/website-design/index.html` | html | 19951 |
-| `sitemap.xml` | site-config | 4357 |
+| `sitemap.xml` | site-config | 4475 |
 | `tools/answer-check/index.html` | html | 11316 |
 | `tools/faq-schema/index.html` | html | 11205 |
 | `tools/hreflang/index.html` | html | 11412 |

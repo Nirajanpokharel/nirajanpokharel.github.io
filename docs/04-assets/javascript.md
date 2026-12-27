@@ -11,6 +11,10 @@ Loaded with `defer` on every page.
 - Adds `.rv` reveal classes and observes them with `IntersectionObserver`
 - On `/packages/`, scrolls to `#builder` when the hash is `#goal-*` or `#pkg-*`
 
+## `assets/hreflang-case.js`
+
+Hreflang case study only, `defer`. Labels stacked table cells on small screens, draws the live set bars, draws the UK and US Ahrefs traffic chart from the published series, and copies code examples to the clipboard. No network request.
+
 ## `assets/home.js`
 
 Home only, `defer`.

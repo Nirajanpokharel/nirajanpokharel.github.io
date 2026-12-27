@@ -19,6 +19,7 @@
 - [Resources](https://nirajanp.com.np/resources/)
 - [Case studies](https://nirajanp.com.np/case-studies/)
 - [FigsFlow SaaS SEO case study](https://nirajanp.com.np/case-studies/figsflow-saas-seo/)
+- [Hreflang multi-region SaaS case study](https://nirajanp.com.np/case-studies/hreflang-multi-region-saas/)
 - [Blogs](https://nirajanp.com.np/blogs/)
 - [SEO vs AEO vs GEO](https://nirajanp.com.np/guides/seo-vs-aeo-vs-geo/)
 - [Map Search Console queries to landing pages](https://nirajanp.com.np/blogs/search-console-query-map/)

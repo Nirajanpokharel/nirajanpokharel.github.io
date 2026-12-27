@@ -47,6 +47,8 @@ Honest limits: campaign management and website build are documented executed wor
 
 The home page and services hub now present four pillars and all eight service URLs, including B2B SaaS SEO. Footer destinations stay the same, with Resources, free tools, checklists, and blogs added to the More list. The services hub also links to `/resources/` and the free tools, including the PageSpeed check, the link extractor, the on-page snapshot, and helpers for snippets, redirects, hreflang, and tracking plans.
 
+The international SEO page still uses the FigsFlow proof card. It now also links to `/case-studies/hreflang-multi-region-saas/`. Existing service titles, canonicals, and FigsFlow figures were left unchanged.
+
 ## New service checklist
 
 1. Copy an existing `services/<slug>/index.html`.

@@ -20,7 +20,7 @@
 | Contact | `ContactPage`, breadcrumbs |
 | Packages | `OfferCatalog`, `FAQPage`, breadcrumbs |
 | Service detail | `Service`, `FAQPage`, breadcrumbs |
-| Guide, FigsFlow study, and new blog articles | `Article`, breadcrumbs |
+| Guide, case studies, and new blog articles | `Article`, breadcrumbs |
 | Free tools hub | `CollectionPage`, `ItemList` of all seventeen tools, breadcrumbs |
 | Individual free tools | `WebPage`, `SoftwareApplication`, breadcrumbs |
 | Resources, checklists, and blogs hubs | `WebPage`, breadcrumbs; `/resources/` also has `CollectionPage` |

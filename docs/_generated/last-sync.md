@@ -5,9 +5,9 @@ do_not_edit: true
 
 # Last documentation sync
 
-- Time (UTC): `2026-12-26 17:59:35Z`
-- HTML pages: **45**
-- Project files scanned: **206**
+- Time (UTC): `2026-12-27 14:31:52Z`
+- HTML pages: **46**
+- Project files scanned: **209**
 - Created this run: **0**
 - Updated this run: **0**
 

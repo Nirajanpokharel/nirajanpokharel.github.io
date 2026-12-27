@@ -68,6 +68,7 @@
     robots-txt.js
     og-preview.js
     hreflang.js
+    hreflang-case.js
     answer-check.js
     tracking-plan.js
     checklist.js
